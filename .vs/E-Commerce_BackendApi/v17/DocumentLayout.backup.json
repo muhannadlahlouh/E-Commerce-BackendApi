@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|c:\\users\\user\\source\\repos\\e-commerce_backendapi\\e-commerce_backendapi\\controllers\\orderadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|solutionrelative:e-commerce_backendapi\\controllers\\orderadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|c:\\users\\user\\source\\repos\\e-commerce_backendapi\\e-commerce_backendapi\\data\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|solutionrelative:e-commerce_backendapi\\data\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|c:\\users\\user\\source\\repos\\e-commerce_backendapi\\e-commerce_backendapi\\dtomodels\\dtoorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|solutionrelative:e-commerce_backendapi\\dtomodels\\dtoorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|c:\\users\\user\\source\\repos\\e-commerce_backendapi\\e-commerce_backendapi\\data\\models\\orderitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|solutionrelative:e-commerce_backendapi\\data\\models\\orderitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|c:\\users\\user\\source\\repos\\e-commerce_backendapi\\e-commerce_backendapi\\data\\models\\trackingdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|solutionrelative:e-commerce_backendapi\\data\\models\\trackingdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|c:\\users\\user\\source\\repos\\e-commerce_backendapi\\e-commerce_backendapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|solutionrelative:e-commerce_backendapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|c:\\users\\user\\source\\repos\\e-commerce_backendapi\\e-commerce_backendapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|solutionrelative:e-commerce_backendapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|c:\\users\\user\\source\\repos\\e-commerce_backendapi\\e-commerce_backendapi\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73BE45E1-864A-46FE-BD67-332787A619E0}|E-Commerce_BackendApi\\E-Commerce_BackendApi.csproj|solutionrelative:e-commerce_backendapi\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 198,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderAdminController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\Controllers\\OrderAdminController.cs",
+              "RelativeDocumentMoniker": "E-Commerce_BackendApi\\Controllers\\OrderAdminController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\Controllers\\OrderAdminController.cs",
+              "RelativeToolTip": "E-Commerce_BackendApi\\Controllers\\OrderAdminController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAkwEcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T09:02:58.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "E-Commerce_BackendApi\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "E-Commerce_BackendApi\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T07:52:02.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "E-Commerce_BackendApi\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "E-Commerce_BackendApi\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAkwE0AAACMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T18:31:35.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderItems.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\Data\\Models\\OrderItems.cs",
+              "RelativeDocumentMoniker": "E-Commerce_BackendApi\\Data\\Models\\OrderItems.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\Data\\Models\\OrderItems.cs",
+              "RelativeToolTip": "E-Commerce_BackendApi\\Data\\Models\\OrderItems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T18:30:12.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\Data\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "E-Commerce_BackendApi\\Data\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\Data\\Models\\Order.cs",
+              "RelativeToolTip": "E-Commerce_BackendApi\\Data\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T18:01:58.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dtoorder.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\DtoModels\\Dtoorder.cs",
+              "RelativeDocumentMoniker": "E-Commerce_BackendApi\\DtoModels\\Dtoorder.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\DtoModels\\Dtoorder.cs",
+              "RelativeToolTip": "E-Commerce_BackendApi\\DtoModels\\Dtoorder.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T18:01:50.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TrackingDetail.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\Data\\Models\\TrackingDetail.cs",
+              "RelativeDocumentMoniker": "E-Commerce_BackendApi\\Data\\Models\\TrackingDetail.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\Data\\Models\\TrackingDetail.cs",
+              "RelativeToolTip": "E-Commerce_BackendApi\\Data\\Models\\TrackingDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T21:04:42.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "E-Commerce_BackendApi\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\E-Commerce_BackendApi\\E-Commerce_BackendApi\\Controllers\\CartController.cs",
+              "RelativeToolTip": "E-Commerce_BackendApi\\Controllers\\CartController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T20:04:35.392Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 92,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
